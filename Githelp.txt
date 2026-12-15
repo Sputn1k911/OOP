@@ -2,3 +2,31 @@
 
 1) git config --global user.name "your_username"
 2) git config --global user.email "your_username@gmai.com"
+Команды только для одно проекта
+3) git init        | Инициализация Гита
+4) git remote add origin link_to_repository | Добавление репозитория
+
+Часто используемые команды
+
+5) git status      | Статус репозитория
+6) git add .       | Добавление файлов в буфер обмена
+7) git commit -m "message" | сохранение всего из буфера обмена
+8) git push origin master   | Отправка изменений в репозитории
+9) git branch              | Для просмотра веток
+10) git branch name_branch | Создание ветки
+
+    git checkout name_branch
+11)                             | для перехода на указанную ветку
+     git switch name_branch
+
+    git checkout -b name_branch
+12)                                 | Создание новой ветки и переход на нее
+    git switch -c name_branch
+
+13) git branch -d name_branch       | Удаление ветки локально
+14) git push origin --delete name_branch   | Удаление в GitHub
+15) git merge name_branch        | Для слияния веток
+
+py -m venv name_venv
+python -m venv name_venv
+python3 -m venv name_venv
